@@ -493,7 +493,7 @@ if page == "1. Siparis Dashboard":
                 charts.c4.setOption(getDonutOption('2. Tür Bazlı Harcama Dağılımı', c4_data));
                 charts.c1.setOption(getBarOption('3. En Çok Sipariş Edilen İlk 10 Ürün (Adet)', data.c1_names, data.c1_vals, '#00f3ff'));
                 charts.c2.setOption(getBarOption('4. En Çok Sermaye Yatırılan İlk 10 Ürün ($)', data.c2_names, data.c2_vals, '#ff00ff'));
-                charts.c5.setOption(getLineOption('5. Aylık Toplam Sermaye Akışı (Son 5 Ay)', data.c5_months, [{ name: 'Sermaye ($)', data: data.c5_vals, color: '#00ff66' }]));
+                charts.c5.setOption(getLineOption('5. Aylık Toplam Sermaye Akışı (Son 12 Ay)', data.c5_months, [{ name: 'Sermaye ($)', data: data.c5_vals, color: '#00ff66' }]));
                 charts.c6.setOption(getLineOption('6. Nakliye Türü Dağılımı (Hava vs Deniz)', data.c6_months, [
                     { name: 'Hava', data: data.c6_air, color: '#ffaa00' },
                     { name: 'Deniz', data: data.c6_sea, color: '#0011ff' }
