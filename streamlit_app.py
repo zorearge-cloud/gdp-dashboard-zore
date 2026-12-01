@@ -350,7 +350,7 @@ if page == "1. Siparis Dashboard":
             c4_data = [{"value": round(row['TOPLAM_SERMAYE'],2), "name": row['TUR']} for _, row in c4_df.iterrows()]
             
             current_idx = months_sequence.index(month) if month in months_sequence else 0
-            start_idx = max(0, current_idx - 4)
+            start_idx = max(0, current_idx - 11)
             display_months = months_sequence[start_idx:current_idx + 1]
             
             df_trend = valid_df[valid_df['SIPARIS_AY'].isin(display_months)].groupby('SIPARIS_AY')['TOPLAM_SERMAYE'].sum().reset_index()
@@ -471,7 +471,7 @@ if page == "1. Siparis Dashboard":
                         tooltip: { trigger: 'axis', backgroundColor: 'rgba(0,0,0,0.8)', textStyle: { color: '#fff' } },
                         legend: { top: '12%', right: '5%', textStyle: { color: '#ffffff', fontWeight: 'bold' } },
                         grid: { left: '4%', right: '4%', bottom: '15%', top: '25%', containLabel: true },
-                        xAxis: { type: 'category', data: xData, axisLabel: { color: '#00f3ff', fontSize: 11 }, axisLine: { lineStyle: { color: '#00f3ff' } } },
+                        xAxis: { type: 'category', data: xData, axisLabel: { color: '#00f3ff', fontSize: 10, interval: 0, rotate: 30 }, axisLine: { lineStyle: { color: '#00f3ff' } } },
                         yAxis: { type: 'value', splitLine: { lineStyle: { color: 'rgba(0, 243, 255, 0.1)', type: 'dashed' } }, axisLabel: { color: '#00f3ff' } },
                         series: seriesData.map(s => ({
                             name: s.name, type: 'line', data: s.data, smooth: true,
